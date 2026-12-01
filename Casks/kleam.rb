@@ -1,6 +1,6 @@
 cask "kleam" do
-  version "1.1.0"
-  sha256 "654e603995d878df3a373f039809a016e5b80ccbc28fc7319657d5e6052445f3"
+  version "1.2.0"
+  sha256 "21030dcdc4e40f7b21ad9f446ee863fac3292f7160219a1b8ca5899d66e62d0f"
 
   url "https://github.com/sudoceohq/kleam/releases/download/v#{version}/Kleam-v#{version}-macos.zip"
   name "Kleam"
